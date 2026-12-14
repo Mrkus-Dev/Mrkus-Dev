@@ -8,6 +8,8 @@
 
 <h2>Engineering useful software. Learning without limits.</h2>
 
+<img alt="Independent developer, Android and network tools, web engineering, AI automation" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=20&amp;duration=3000&amp;pause=1200&amp;color=1398AD&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Independent+Developer;Android+%26+Network+Tools;Web+Engineering;AI-assisted+Automation" />
+
 [![GitHub](https://img.shields.io/badge/GitHub-Mrkus--Dev-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mrkus-Dev)
 [![Android project](https://img.shields.io/badge/Android-MRK%20Modem-087B91?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Mrkus-Dev/mrk-modem-manager)
 [![Web project](https://img.shields.io/badge/Web-MrKarir%20AI-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mrkus-Dev/mrkarir-ai)
@@ -48,6 +50,9 @@ A local-first Android project for modem signal and traffic monitoring, offline d
 
 [![Android build](https://github.com/Mrkus-Dev/mrk-modem-manager/actions/workflows/android.yml/badge.svg)](https://github.com/Mrkus-Dev/mrk-modem-manager/actions/workflows/android.yml)
 
+[![Stars](https://img.shields.io/github/stars/Mrkus-Dev/mrk-modem-manager?style=flat-square)](https://github.com/Mrkus-Dev/mrk-modem-manager/stargazers)
+[![Last commit](https://img.shields.io/github/last-commit/Mrkus-Dev/mrk-modem-manager?style=flat-square)](https://github.com/Mrkus-Dev/mrk-modem-manager/commits/main)
+
 **Stage:** Alpha v0.2.0; hardware compatibility testing pending.
 
 [Source](https://github.com/Mrkus-Dev/mrk-modem-manager) · [Builds](https://github.com/Mrkus-Dev/mrk-modem-manager/actions) · [Roadmap](https://github.com/Mrkus-Dev/mrk-modem-manager/blob/main/docs/ROADMAP.md)
@@ -62,6 +67,9 @@ A local-first Android project for modem signal and traffic monitoring, offline d
 A developing portal for discovering job opportunities, with search, filtering, expiration handling and an API foundation.
 
 `PHP` `Python` `JavaScript` `SQLite`
+
+[![Stars](https://img.shields.io/github/stars/Mrkus-Dev/mrkarir-ai?style=flat-square)](https://github.com/Mrkus-Dev/mrkarir-ai/stargazers)
+[![Last commit](https://img.shields.io/github/last-commit/Mrkus-Dev/mrkarir-ai?style=flat-square)](https://github.com/Mrkus-Dev/mrkarir-ai/commits)
 
 **Stage:** MVP / active development; not a production release.
 
@@ -159,9 +167,44 @@ flowchart LR
 
 ## GitHub activity
 
-Explore my public work, contributions and development history directly on GitHub.
+<div align="center">
+
+<img alt="MRKX public contribution summary" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Mrkus-Dev&amp;theme=github_dark" width="95%" />
+
+<img alt="Public GitHub activity summary" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Mrkus-Dev&amp;theme=github_dark" width="47%" />
+<img alt="Repository language distribution" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Mrkus-Dev&amp;theme=github_dark" width="47%" />
+
+<img alt="Recent public contribution graph" src="https://github-readme-activity-graph.vercel.app/graph?username=Mrkus-Dev&amp;theme=github-compact&amp;hide_border=true" width="95%" />
+
+</div>
+
+These optional third-party cards display public GitHub activity and may be delayed or unavailable. GitHub's own profile and repository history remain the source of record.
 
 [Repositories](https://github.com/Mrkus-Dev?tab=repositories) · [Profile activity](https://github.com/Mrkus-Dev) · [MRK Android builds](https://github.com/Mrkus-Dev/mrk-modem-manager/actions)
+
+## Technical lab & learning roadmap
+
+| Area | Planned experiment | Purpose |
+| :--- | :--- | :--- |
+| MRK Modem API Lab | Document authorized modem API behavior and create offline test fixtures | Repeatable compatibility testing |
+| MRK Network Monitor | Read-only OpenWrt and Armbian health dashboard | Local network visibility |
+| MRK Notify | Opt-in Telegram notifications for service health and career updates | Useful automation without sharing private data |
+| Developer portfolio | Lightweight project website, release notes and technical articles | Share documented progress |
+| Web API lab | Authentication, validation and automated tests in local environments | Improve backend reliability |
+
+These are learning and development goals, not released products.
+
+<details>
+<summary>Open-source references & acknowledgements</summary>
+
+- [Huawei Manager Mobile](https://github.com/alrescha79-cmd/huawei-manager-mobile) — reference for modem management concepts and documentation practices.
+- [Huawei LTE API collection](https://github.com/alrescha79-cmd/bruno-huawei-lte-api) — reference for structured API testing on authorized devices.
+- [OpenWrt](https://openwrt.org/) — embedded networking platform.
+- [GitHub Actions](https://docs.github.com/actions) — continuous integration and build automation.
+
+MRKX projects retain their own identity and acknowledge upstream projects when appropriate. References do not imply affiliation or authorship.
+
+</details>
 
 ## Collaboration
 
