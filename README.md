@@ -12,7 +12,7 @@
 
 [![GitHub](https://img.shields.io/badge/GitHub-Mrkus--Dev-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mrkus-Dev)
 [![Android project](https://img.shields.io/badge/Android-SignalDesk-087B91?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Mrkus-Dev/mrk-modem-manager)
-[![Web project](https://img.shields.io/badge/Web-MrKarir%20AI-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mrkus-Dev/mrkarir-ai)
+[![Web project](https://img.shields.io/badge/Web-KarirScope-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mrkus-Dev/mrkarir-ai)
 
 [About](#about-me) · [Projects](#featured-projects) · [Stack](#technology-stack) · [Roadmap](#development-roadmap) · [Collaboration](#collaboration)
 
@@ -60,7 +60,7 @@ A local-first Android project for modem signal and traffic monitoring, offline d
 </td>
 <td width="50%" valign="top">
 
-### [MrKarir AI Indonesia](https://github.com/Mrkus-Dev/mrkarir-ai)
+### [KarirScope](https://github.com/Mrkus-Dev/mrkarir-ai)
 
 **Web · Career information**
 
@@ -80,11 +80,11 @@ A developing portal for discovering job opportunities, with search, filtering, e
 <tr>
 <td width="50%" valign="top">
 
-### [DL Safelink](https://github.com/Mrkus-Dev/dl-safelink)
+### [LinkGate](https://github.com/Mrkus-Dev/dl-safelink)
 
 **Web infrastructure**
 
-A dedicated redirect and safelink center for the MRK InfoCenter ecosystem.
+A dedicated redirect and safelink center for the career information ecosystem.
 
 **Stage:** Development.
 
@@ -95,7 +95,7 @@ A dedicated redirect and safelink center for the MRK InfoCenter ecosystem.
 
 [DeployHub Auto](https://github.com/Mrkus-Dev/deployhub-auto) — deployment automation
 
-[CrushPic Pro](https://github.com/Mrkus-Dev/crushpic-pro) — image optimization in CI
+[CrushPic](https://github.com/Mrkus-Dev/crushpic-pro) — image optimization in CI
 
 [SEO Sentinel](https://github.com/Mrkus-Dev/seo-sentinel) — SEO checks
 
@@ -161,8 +161,8 @@ flowchart LR
 | Workstream | Current foundation | Next milestone |
 | :--- | :--- | :--- |
 | SignalDesk | Android CI build, signal monitoring, modem web portal | Physical modem tests, native integrations, UI improvements |
-| MrKarir AI | Job portal MVP and API foundation | Better source verification, reliability and user experience |
-| MRK infrastructure | Learning lightweight self-hosted services | Monitoring, reproducible deployments and documentation |
+| KarirScope | Job portal MVP and API foundation | Better source verification, reliability and user experience |
+| Local infrastructure | Learning lightweight self-hosted services | Monitoring, reproducible deployments and documentation |
 | AI automation | Workflow experiments | Human-supervised, testable automation |
 
 ## GitHub activity
