@@ -53,7 +53,7 @@ A local-first Android project for modem signal and traffic monitoring, offline d
 [![Stars](https://img.shields.io/github/stars/Mrkus-Dev/mrk-modem-manager?style=flat-square)](https://github.com/Mrkus-Dev/mrk-modem-manager/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/Mrkus-Dev/mrk-modem-manager?style=flat-square)](https://github.com/Mrkus-Dev/mrk-modem-manager/commits/main)
 
-**Stage:** Alpha v0.2.1; hardware compatibility testing pending.
+**Stage:** Alpha v0.3.0; hardware compatibility testing pending.
 
 [Source](https://github.com/Mrkus-Dev/mrk-modem-manager) · [Builds](https://github.com/Mrkus-Dev/mrk-modem-manager/actions) · [Roadmap](https://github.com/Mrkus-Dev/mrk-modem-manager/blob/main/docs/ROADMAP.md)
 
@@ -211,6 +211,21 @@ These are learning and development goals, not released products.
 MRKX projects retain their own identity and acknowledge upstream projects when appropriate. References do not imply affiliation or authorship.
 
 </details>
+
+## Build & maintenance status
+
+| Project | Verified scope | CI |
+| --- | --- | --- |
+| [SignalDesk / LinkCore](https://github.com/Mrkus-Dev/mrk-modem-manager) | Android debug APK, Java JAR, offline fixtures | [Android builds](https://github.com/Mrkus-Dev/mrk-modem-manager/actions/workflows/android.yml) |
+| [NodePulse and toolkit](https://github.com/Mrkus-Dev/mrk-modem-manager/blob/main/docs/ECOSYSTEM.md) | Linux collector, sampled rates, source archives | [Ecosystem tests](https://github.com/Mrkus-Dev/mrk-modem-manager/actions/workflows/ecosystem.yml) |
+| [KarirScope](https://github.com/Mrkus-Dev/mrkarir-ai) | PHP, isolated SQLite and local HTTP integration | [Checks](https://github.com/Mrkus-Dev/mrkarir-ai/actions) |
+| [LinkGate](https://github.com/Mrkus-Dev/dl-safelink) | Destination format checks | [Checks](https://github.com/Mrkus-Dev/dl-safelink/actions) |
+| [CrushPic](https://github.com/Mrkus-Dev/crushpic-pro) | Synthetic image compression | [Checks](https://github.com/Mrkus-Dev/crushpic-pro/actions) |
+| [DeployHub Auto](https://github.com/Mrkus-Dev/deployhub-auto) | Deployment plan / dry-run | [Checks](https://github.com/Mrkus-Dev/deployhub-auto/actions) |
+| [SEO Sentinel](https://github.com/Mrkus-Dev/seo-sentinel) | Static metadata checks | [Checks](https://github.com/Mrkus-Dev/seo-sentinel/actions) |
+| [Open Source Fix Lab](https://github.com/Mrkus-Dev/open-source-bounty-hunter) | Local regression examples | [Checks](https://github.com/Mrkus-Dev/open-source-bounty-hunter/actions) |
+
+Upstream mirrors and historical reference archives are not original maintained products. Device compatibility, production hosting, release signing and live integrations require separate verification.
 
 ## Collaboration
 
