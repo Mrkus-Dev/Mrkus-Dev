@@ -194,6 +194,8 @@ These optional third-party cards display public GitHub activity and may be delay
 
 These are learning and development goals, not released products.
 
+[Full MRKX engineering roadmap and delivery criteria](./docs/ECOSYSTEM-ROADMAP.md)
+
 <details>
 <summary>Open-source references & acknowledgements</summary>
 
