@@ -11,7 +11,7 @@
 <img alt="Independent developer, Android and network tools, web engineering, AI automation" src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=20&amp;duration=3000&amp;pause=1200&amp;color=1398AD&amp;center=true&amp;vCenter=true&amp;width=650&amp;lines=Independent+Developer;Android+%26+Network+Tools;Web+Engineering;AI-assisted+Automation" />
 
 [![GitHub](https://img.shields.io/badge/GitHub-Mrkus--Dev-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mrkus-Dev)
-[![Android project](https://img.shields.io/badge/Android-MRK%20Modem-087B91?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Mrkus-Dev/mrk-modem-manager)
+[![Android project](https://img.shields.io/badge/Android-SignalDesk-087B91?style=for-the-badge&logo=android&logoColor=white)](https://github.com/Mrkus-Dev/mrk-modem-manager)
 [![Web project](https://img.shields.io/badge/Web-MrKarir%20AI-2563EB?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mrkus-Dev/mrkarir-ai)
 
 [About](#about-me) · [Projects](#featured-projects) · [Stack](#technology-stack) · [Roadmap](#development-roadmap) · [Collaboration](#collaboration)
@@ -40,7 +40,7 @@ My interests connect software engineering, computer networking, lightweight infr
 <tr>
 <td width="50%" valign="top">
 
-### [MRK Modem Manager](https://github.com/Mrkus-Dev/mrk-modem-manager)
+### [SignalDesk](https://github.com/Mrkus-Dev/mrk-modem-manager)
 
 **Android · Network management**
 
@@ -53,7 +53,7 @@ A local-first Android project for modem signal and traffic monitoring, offline d
 [![Stars](https://img.shields.io/github/stars/Mrkus-Dev/mrk-modem-manager?style=flat-square)](https://github.com/Mrkus-Dev/mrk-modem-manager/stargazers)
 [![Last commit](https://img.shields.io/github/last-commit/Mrkus-Dev/mrk-modem-manager?style=flat-square)](https://github.com/Mrkus-Dev/mrk-modem-manager/commits/main)
 
-**Stage:** Alpha v0.2.0; hardware compatibility testing pending.
+**Stage:** Alpha v0.2.1; hardware compatibility testing pending.
 
 [Source](https://github.com/Mrkus-Dev/mrk-modem-manager) · [Builds](https://github.com/Mrkus-Dev/mrk-modem-manager/actions) · [Roadmap](https://github.com/Mrkus-Dev/mrk-modem-manager/blob/main/docs/ROADMAP.md)
 
@@ -160,7 +160,7 @@ flowchart LR
 
 | Workstream | Current foundation | Next milestone |
 | :--- | :--- | :--- |
-| MRK Modem Manager | Android CI build, signal monitoring, modem web portal | Physical modem tests, native integrations, UI improvements |
+| SignalDesk | Android CI build, signal monitoring, modem web portal | Physical modem tests, native integrations, UI improvements |
 | MrKarir AI | Job portal MVP and API foundation | Better source verification, reliability and user experience |
 | MRK infrastructure | Learning lightweight self-hosted services | Monitoring, reproducible deployments and documentation |
 | AI automation | Workflow experiments | Human-supervised, testable automation |
@@ -182,13 +182,17 @@ These optional third-party cards display public GitHub activity and may be delay
 
 [Repositories](https://github.com/Mrkus-Dev?tab=repositories) · [Profile activity](https://github.com/Mrkus-Dev) · [MRK Android builds](https://github.com/Mrkus-Dev/mrk-modem-manager/actions)
 
+## Product names & technical lab
+
+Each product has its own name: SignalDesk, LinkCore, LinkLab, NodePulse, RouterView, SignalPeek, HealthPing and DevField Notes. Existing repository URLs remain stable. [Module status](https://github.com/Mrkus-Dev/mrk-modem-manager/blob/main/docs/ECOSYSTEM.md) distinguishes implemented prototypes from verified releases.
+
 ## Technical lab & learning roadmap
 
 | Area | Planned experiment | Purpose |
 | :--- | :--- | :--- |
-| MRK Modem API Lab | Document authorized modem API behavior and create offline test fixtures | Repeatable compatibility testing |
-| MRK Network Monitor | Read-only OpenWrt and Armbian health dashboard | Local network visibility |
-| MRK Notify | Opt-in Telegram notifications for service health and career updates | Useful automation without sharing private data |
+| LinkLab | Document authorized modem API behavior and create offline test fixtures | Repeatable compatibility testing |
+| NodePulse | Read-only OpenWrt and Armbian health dashboard | Local network visibility |
+| HealthPing | Opt-in Telegram notifications for service health and career updates | Useful automation without sharing private data |
 | Developer portfolio | Lightweight project website, release notes and technical articles | Share documented progress |
 | Web API lab | Authentication, validation and automated tests in local environments | Improve backend reliability |
 

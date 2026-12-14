@@ -16,7 +16,7 @@ The goal is to build a cohesive, privacy-aware portfolio rather than many empty 
 These names are reserved in this plan only; repositories are not created until confirmed on GitHub.
 
 ## Existing flagship projects
-- [MRK Modem Manager](https://github.com/Mrkus-Dev/mrk-modem-manager): Android prototype. Validate physical modem, manual-login SMS portal, and release signing before claiming stable support.
+- [SignalDesk](https://github.com/Mrkus-Dev/mrk-modem-manager): Android prototype. Validate physical modem, manual-login SMS portal, and release signing before claiming stable support.
 - [MrKarir AI](https://github.com/Mrkus-Dev/mrkarir-ai): career information MVP. Prioritize official source links, expiry handling, verification status and reliable data ingestion.
 
 ## Definition of done
