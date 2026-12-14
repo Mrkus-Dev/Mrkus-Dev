@@ -1,66 +1,77 @@
 <div align="center">
 
-# 👋 KUSNADI YA
+# KUSNADI YA · MRKX
 
-### 💬 Admin Chat · 📊 Data Entry · 🛍️ Admin Toko Online
+### Independent Developer | Network Technology | AI Automation
 
-**Teliti dalam mengelola data, jelas dalam komunikasi tertulis, dan siap mendukung operasional toko online.**
+**Building practical software for connected systems, reliable workflows, and everyday problems.**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-KUSNADI%20YA-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kusnadiya)
-[![GitHub](https://img.shields.io/badge/GitHub-Mrkus--Dev-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mrkus-Dev)
+[GitHub](https://github.com/Mrkus-Dev) · [MrKarir AI](https://github.com/Mrkus-Dev/mrkarir-ai) · [MRK Modem Manager](https://github.com/Mrkus-Dev/mrk-modem-manager)
+
+`BUILD` · `AUTOMATE` · `SECURE` · `IMPROVE`
 
 </div>
 
-## 👤 Tentang Saya
+---
 
-Saya berfokus pada pekerjaan administrasi yang membutuhkan ketelitian, kerapian data, dan komunikasi tertulis yang jelas. Saya tertarik pada posisi **admin chat, data entry, dan admin toko online**. Pengalaman saya sebagai operator di Shopee Express Bekasi DC membantu saya terbiasa mengikuti alur kerja dan memeriksa pencatatan dengan cermat.
+## About me
 
-## 💼 Pengalaman Kerja
+I'm an independent developer and technology learner from Indonesia, building projects under the **MRKX** identity. My interests span web development, Android applications, computer networking, AI automation, and defensive application security.
 
-### Operator · Shopee Express Bekasi DC
+I enjoy turning ideas into working prototypes, documenting what I learn, and improving software through testing and iteration. I also bring practical experience in operations, data handling, and structured workflows.
 
-- Melakukan pemindaian paket dalam kegiatan operasional harian.
-- Menangani paket pada proses inbound dan outbound.
-- Membantu memastikan paket tercatat dan diproses sesuai alur kerja.
-- Menjaga ketelitian dan keteraturan saat menangani paket.
+## Featured projects
 
-## 🧩 Kemampuan
+| Project | What I'm building | Stage |
+| :--- | :--- | :--- |
+| [**MRK Modem Manager**](https://github.com/Mrkus-Dev/mrk-modem-manager) | Local-first Android modem monitoring, signal and traffic dashboard, and an official modem admin/SMS portal. Java, Gradle, GitHub Actions. | Alpha v0.2.0 |
+| [**MrKarir AI Indonesia**](https://github.com/Mrkus-Dev/mrkarir-ai) | A job-information portal with search, filters, expiration handling, and an API foundation. PHP, Python, JavaScript, SQLite. | MVP |
+| [**DL Safelink**](https://github.com/Mrkus-Dev/dl-safelink) | Dedicated redirect and safelink center for the MRK InfoCenter ecosystem. | Development |
 
-| Bidang | Hal yang dapat saya kerjakan |
+### Other experiments
+
+[DeployHub Auto](https://github.com/Mrkus-Dev/deployhub-auto) · deployment automation  
+[CrushPic Pro](https://github.com/Mrkus-Dev/crushpic-pro) · image optimization in CI  
+[SEO Sentinel](https://github.com/Mrkus-Dev/seo-sentinel) · automated SEO checks
+
+These repositories include experiments and prototypes; project capabilities and availability vary. See each repository for current status.
+
+## Technology & learning stack
+
+| Area | Tools and interests |
 | :--- | :--- |
-| 💬 Admin chat | Menyusun balasan pelanggan yang jelas dan sopan |
-| 📊 Data entry | Memasukkan, memeriksa, dan merapikan data |
-| 🛍️ Administrasi toko | Menyiapkan judul dan deskripsi produk |
-| ✍️ Konten singkat | Membuat caption dan teks promosi |
-| 📄 Dokumen | Mengetik dan merapikan dokumen |
+| **Languages** | Java · PHP · Python · JavaScript · HTML · CSS · Bash |
+| **Mobile** | Native Android · Android SDK · Gradle |
+| **Web & data** | REST APIs · SQLite · responsive web interfaces |
+| **Infrastructure** | Linux · Armbian · OpenWrt · Docker · Cloudflare |
+| **Automation** | Git · GitHub Actions · n8n · AI-assisted development |
+| **Networking & security** | TCP/IP · LTE modem management · troubleshooting · secure coding · authorized testing |
 
-## 🗂️ Contoh Pekerjaan
+## Current focus
 
-> **Contoh latihan mandiri**, bukan hasil pekerjaan untuk klien.
+- Improving MRK Modem Manager with device compatibility testing, authenticated integrations, and a better Android experience.
+- Developing MrKarir AI into a reliable career-information platform.
+- Learning more about lightweight self-hosted services, network monitoring, CI/CD, and responsible AI automation.
+- Strengthening software quality through documentation, testing, and privacy-aware design.
 
-### 💬 Balasan pelanggan
+## Engineering principles
 
-> Terima kasih sudah menghubungi kami. Mohon kirimkan nama produk atau nomor pesanan agar saya dapat membantu memeriksa informasi yang Anda butuhkan.
+| Build small | Test honestly | Secure by design |
+| :--- | :--- | :--- |
+| Start with working foundations and iterate. | Distinguish tested features from roadmap ideas. | Respect authorization, user privacy, and least privilege. |
 
-### 🛍️ Deskripsi produk
+---
 
-> Template administrasi siap pakai untuk membantu mencatat dan merapikan data pekerjaan harian. Formatnya sederhana, mudah disesuaikan, dan cocok untuk kebutuhan usaha kecil.
+## Tentang saya
 
-### 📊 Pengelolaan data
+Saya adalah pengembang independen dari Indonesia yang terus belajar membangun aplikasi Android, sistem web, otomasi AI, dan solusi jaringan. Saya mengutamakan proyek yang bermanfaat, dokumentasi yang jelas, dan pengembangan bertahap berdasarkan hasil pengujian.
 
-Menyusun tabel produk berisi **nama, kategori, harga, stok, dan status** agar informasi mudah diperiksa serta diperbarui.
+Saya terbuka untuk kolaborasi open source, diskusi teknologi, dan kesempatan belajar.
 
-## ✅ Cara Saya Bekerja
+<div align="center">
 
-Saya mengutamakan instruksi yang jelas, pencatatan yang rapi, dan pemeriksaan ulang sebelum menyerahkan pekerjaan. Dalam komunikasi tertulis, saya berusaha menyampaikan informasi secara sopan, tepat, dan mudah dipahami.
+**MRKX — Build with purpose. Improve with practice.**
 
-## 💻 Proyek dan Minat Tambahan
+[Explore my repositories](https://github.com/Mrkus-Dev?tab=repositories)
 
-Saya juga belajar pengembangan web, otomasi, dan keamanan aplikasi. Proyek yang sedang saya kembangkan adalah **[MrKarir AI](https://mrkarirai.web.id)**, portal informasi lowongan kerja yang masih dalam tahap pengembangan. Kegiatan ini membantu saya melatih keterampilan menyusun informasi dan dokumentasi digital.
-
-## 📫 Kontak
-
-Saya terbuka untuk kesempatan kerja di bidang **admin chat, data entry, dan administrasi toko online**.
-
-- 🔗 [LinkedIn: KUSNADI YA](https://www.linkedin.com/in/kusnadiya)
-- 💻 [GitHub: Mrkus-Dev](https://github.com/Mrkus-Dev)
+</div>
