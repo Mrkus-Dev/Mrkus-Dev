@@ -105,6 +105,13 @@ A dedicated redirect and safelink center for the career information ecosystem.
 </tr>
 </table>
 
+## Official project websites
+
+- [MRKARIR AI / KarirScope](https://mrkarirai.web.id/) — career information and practical job-search guides.
+- [PeluangKu](https://peluangku.web.id/) — education, skills and small-business guides.
+
+These are MRKX projects maintained separately; their topics and content remain distinct.
+
 ## Technology stack
 
 *Technologies used in projects and areas of ongoing learning, not a claim of expert proficiency.*
